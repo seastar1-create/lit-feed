@@ -2,7 +2,23 @@
 
 최종 업데이트: 2026-12-07
 
+## 이번 주 신규 (2026-12-07)
+
+- [Synergistic W/B Doping of LiFePO4 via Solid-State Synthesis for Enhanced Li-Ion Kinetics and High-Rate Performance](https://doi.org/10.3390/ma19235188) — Materials (MDPI) 19(23), 5188
+- [Non-Capacity-Contributing Zinc Doping for Structural Regulation of LiFePO4 Cathode Materials](https://doi.org/10.3390/molecules31234264) — Molecules (MDPI) 31(23), 4264
+- [glass core] [Investigations into Gas-Phase Formation in Glass CRMs during LA-ICP-MS](https://doi.org/10.1021/acs.analchem.6c05855) — Anal. Chem. 98(47), 34512–34519
+- [glass core] [DNP to Establish New Production Line for Mass Production of TGV Glass Core Substrates](https://www.global.dnp/en/news/detail/2026/12/03/) — DNP News Release, 2026-12-03
+- [glass core] [TGV形成を16時間超から約2時間に短縮、Rumienの多層ガラスインターポーザがCES 2027最高賞を受賞](https://news.mynavi.jp/techplus/article/20261204-5478972) — Mynavi News TECH+, 2026-12-04
+
 ## LFP solid-state synthesis (고상합성)
+
+### Synergistic W/B Doping of LiFePO4 via Solid-State Synthesis for Enhanced Li-Ion Kinetics and High-Rate Performance
+
+- Caglayan, Meryemoglu, Cirmi — Materials (MDPI) 19(23), 5188, 2026
+- 링크: https://doi.org/10.3390/ma19235188
+- 추가: 2026-12-07 (주간)
+- 핵심: iron oxalate(FeC2O4·2H2O)–LiOH·H2O–NH4H2PO4 고상합성(solid-state synthesis)에 W(Fe site)·B(P site)를 co-doping(LiFe0.99W0.01P0.98B0.02O4@C). planetary ball milling(ethanol, 400 rpm, 6 h, ZrO2) 후 350 °C 4 h pre-calcination → 700 °C 8 h 소성(calcination, Ar/H2 95:5), carbon source는 α-lactose(목표 약 2.5 wt% C).
+- 시사점: W·B 함량을 microwave digestion(HNO3/HCl) 후 ICP-MS로 확인. B는 휘발 손실과 memory effect, W는 HCl계에서의 가수분해·침전이 걱정되므로 HF 또는 tartaric acid 첨가와 회수율(spike recovery) 검증이 필요합니다.
 
 ### Phospho-olivines as Positive-Electrode Materials for Rechargeable Lithium Batteries
 
@@ -45,6 +61,14 @@
 - 시사점: Li 염 순도 99.5% 이상과 Fe·Na·Mg 관리를 강조합니다. 원료 Li2CO3 불순물 ICP 규격의 근거로 쓸 수 있습니다.
 
 ## LFP doping·불순물 ICP-OES / ICP-MS 분석
+
+### Non-Capacity-Contributing Zinc Doping for Structural Regulation of LiFePO4 Cathode Materials
+
+- Song, Dong, Huang, Fan, Zhou — Molecules (MDPI) 31(23), 4264, 2026
+- 링크: https://doi.org/10.3390/molecules31234264
+- 추가: 2026-12-07 (주간)
+- 핵심: [지난 항목, 2026-11-23 공개] LiFe1−xZnxPO4/C(x = 0–0.075)의 Zn doping 효과 연구. 합성은 hydrothermal + 650 °C 소성(wet route)이고, Zn·Fe 조성은 aqua regia(HNO3:HCl 1:3) digestion 후 ICP-OES(n = 3)로 확인했습니다.
+- 시사점: aqua regia만으로는 carbon-coated LFP의 잔류 탄소·불용분 처리와 Zn 회수율 근거가 약합니다. 사내 법에서는 Zn 213.857 nm의 Fe 매트릭스 분광간섭(spectral interference)과 matrix-matched 검량을 따로 확인해야 합니다.
 
 ### Overcoming Incomplete Digestion of Ti-Doped LiFePO4 Cathode Materials: Microwave-Assisted Sample Preparation and Single-Laboratory Validated ICP-OES Determination of Li, Fe, P, and Ti
 
@@ -95,6 +119,30 @@
 - 시사점: 미량 불순물 분석을 ICP-MS로 확장할 때 근거로 쓸 수 있습니다.
 
 ## 반도체 패키징 기판·유전체 원소분석 (PID / epoxy / glass core)
+
+### [glass core] Investigations into Gas-Phase Formation in Glass CRMs during LA-ICP-MS
+
+- Oberholzer, Umfahrer, Günther — Anal. Chem. 98(47), 34512–34519, 2026
+- 링크: https://doi.org/10.1021/acs.analchem.6c05855
+- 추가: 2026-12-07 (주간)
+- 핵심: pulse-resolved LA-ICP-TOFMS로 NIST SRM 610/612 유리를 ablation할 때 Zn, Ge, As, Cd, Sn, Sb 일부가 입자(particle)가 아닌 기체상(gas phase)으로 운반됨을 확인. 기체 분율은 SRM 612 > 610이고, fluence가 높을수록 줄며 ablation 초반에 가장 큽니다.
+- 시사점: glass core·TGV 기판을 NIST 610/612로 정량할 때 Zn·Cd·Ge는 internal standard 선택이 정확도를 좌우합니다. 내부표준 선정 기준에 기체상 거동을 추가하고, pre-ablation 구간을 제외한 적분 구간 설정을 검토할 만합니다.
+
+### [glass core] DNP to Establish New Production Line for Mass Production of TGV Glass Core Substrates
+
+- Dai Nippon Printing (press release) — DNP News Release, 2026-12-03, 2026
+- 링크: https://www.global.dnp/en/news/detail/2026/12/03/
+- 추가: 2026-12-07 (주간)
+- 핵심: DNP가 Kuki 공장에 TGV(through-glass via) glass core 기판 양산 라인을 짓기로 하고 FY2026–2028에 430억 엔을 투자. 2028년 가동, FY2030 양산, FY2032 매출 300억 엔이 목표입니다(2025년 pilot line 가동, 기판 업체에 샘플 공급 중).
+- 시사점: glass core 공급망이 2028~2030년 양산 단계로 들어가므로, 입고 유리·TGV 도금층의 미량 금속(Na, K, Fe, Cu 등)과 계면 오염을 보는 LA-ICP-MS 수입검사(incoming QC) 법을 미리 준비할 시점입니다.
+
+### [glass core] TGV形成を16時間超から約2時間に短縮、Rumienの多層ガラスインターポーザがCES 2027最高賞を受賞
+
+- マイナビニュース TECH+ 編集部 — Mynavi News TECH+, 2026-12-04, 2026
+- 링크: https://news.mynavi.jp/techplus/article/20261204-5478972
+- 추가: 2026-12-07 (주간)
+- 핵심: 한국 Rumien의 다층 glass interposer(MLG, 0.145 mm 유리 5장·배선 7층, 총 0.845 mm)가 CES 2027 Innovation Awards Best of Innovation 선정. 미리 성형한 solid Cu 도체를 TGV에 넣는 'Wire Core' 방식으로, 약 3만 개 TGV 기준 via 형성 시간을 16시간 이상(전해도금)에서 약 2시간으로 줄였다고 주장합니다(CES 측 미검증).
+- 시사점: 다층 유리 적층 구조는 유리/접착층/Cu 계면이 여러 개라, LA-ICP-MS depth profiling으로 층간 Cu 확산과 접착층의 할로겐·금속 오염을 보는 분석 수요가 생깁니다.
 
 ### [PID] A versatile approach for the preparation of matrix-matched standards for LA-ICP-MS analysis – Standard addition by the spraying of liquid standards
 
