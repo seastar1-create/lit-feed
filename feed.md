@@ -1,14 +1,12 @@
 # 핵심 문헌 Baseline + 주간 업데이트
 
-최종 업데이트: 2026-12-07
+최종 업데이트: 2026-12-14
 
-## 이번 주 신규 (2026-12-07)
+## 이번 주 신규 (2026-12-14)
 
-- [Synergistic W/B Doping of LiFePO4 via Solid-State Synthesis for Enhanced Li-Ion Kinetics and High-Rate Performance](https://doi.org/10.3390/ma19235188) — Materials (MDPI) 19(23), 5188
-- [Non-Capacity-Contributing Zinc Doping for Structural Regulation of LiFePO4 Cathode Materials](https://doi.org/10.3390/molecules31234264) — Molecules (MDPI) 31(23), 4264
-- [glass core] [Investigations into Gas-Phase Formation in Glass CRMs during LA-ICP-MS](https://doi.org/10.1021/acs.analchem.6c05855) — Anal. Chem. 98(47), 34512–34519
-- [glass core] [DNP to Establish New Production Line for Mass Production of TGV Glass Core Substrates](https://www.global.dnp/en/news/detail/2026/12/03/) — DNP News Release, 2026-12-03
-- [glass core] [TGV形成を16時間超から約2時間に短縮、Rumienの多層ガラスインターポーザがCES 2027最高賞を受賞](https://news.mynavi.jp/techplus/article/20261204-5478972) — Mynavi News TECH+, 2026-12-04
+- [Preparation and performance study of Mg and Ti Co-doped LiFePO4 cathode materials](https://doi.org/10.1007/s10008-026-06780-0) — Journal of Solid State Electrochemistry (online 2026-11-27)
+- [Coupled Mn/B Modification of LiFePO4/C Cathodes: Structural Characteristics and High-Rate Electrochemical Response](https://doi.org/10.3390/batteries12120533) — Batteries (MDPI) 12(12), 533
+- [glass core] [Haiji Semiconductor Completes Tens of Millions in Series A Financing, Led by Yuanqi Capital](https://longbridge.com/en/news/308575228) — Longbridge News, 2026-12-13
 
 ## LFP solid-state synthesis (고상합성)
 
@@ -19,6 +17,14 @@
 - 추가: 2026-12-07 (주간)
 - 핵심: iron oxalate(FeC2O4·2H2O)–LiOH·H2O–NH4H2PO4 고상합성(solid-state synthesis)에 W(Fe site)·B(P site)를 co-doping(LiFe0.99W0.01P0.98B0.02O4@C). planetary ball milling(ethanol, 400 rpm, 6 h, ZrO2) 후 350 °C 4 h pre-calcination → 700 °C 8 h 소성(calcination, Ar/H2 95:5), carbon source는 α-lactose(목표 약 2.5 wt% C).
 - 시사점: W·B 함량을 microwave digestion(HNO3/HCl) 후 ICP-MS로 확인. B는 휘발 손실과 memory effect, W는 HCl계에서의 가수분해·침전이 걱정되므로 HF 또는 tartaric acid 첨가와 회수율(spike recovery) 검증이 필요합니다.
+
+### Preparation and performance study of Mg and Ti Co-doped LiFePO4 cathode materials
+
+- Xing-Xian Luo, Dong-Qiong Ju, Ming-Sen Xian, Guang-Qiang Ma, Lin Deng, … Hong-Wei Ge — Journal of Solid State Electrochemistry (online 2026-11-27), 2026
+- 링크: https://doi.org/10.1007/s10008-026-06780-0
+- 추가: 2026-12-14 (주간)
+- 핵심: [지난 항목, 2026-11-27 공개] in-situ Mg-doped FePO4 전구체(precursor) + Li2CO3 + 유기 탄소원 + nano-TiO2(Ti source)를 wet ball milling(600 rpm, 5 h)·spray drying 후 700 °C/8 h 소성(calcination)하는 FePO4 route 고상합성(solid-state synthesis). Mg–Ti co-doped LFP는 154.4 mAh/g(0.1C), 116.7 mAh/g(5C), 1C 500 cycle 후 95.2% 유지를 보고했습니다(Mg 단독 98.6%가 더 높음).
+- 시사점: Mg를 FePO4 단계에서 넣고 Ti는 소성 단계에서 넣는 2단 도핑이라, 전구체·최종 LFP 각각에서 Mg/Ti 함량과 균일도를 ICP-OES로 추적하고 TiO2 잔류 불용분은 HF/microwave digestion으로 회수율을 확인해야 합니다.
 
 ### Phospho-olivines as Positive-Electrode Materials for Rechargeable Lithium Batteries
 
@@ -69,6 +75,14 @@
 - 추가: 2026-12-07 (주간)
 - 핵심: [지난 항목, 2026-11-23 공개] LiFe1−xZnxPO4/C(x = 0–0.075)의 Zn doping 효과 연구. 합성은 hydrothermal + 650 °C 소성(wet route)이고, Zn·Fe 조성은 aqua regia(HNO3:HCl 1:3) digestion 후 ICP-OES(n = 3)로 확인했습니다.
 - 시사점: aqua regia만으로는 carbon-coated LFP의 잔류 탄소·불용분 처리와 Zn 회수율 근거가 약합니다. 사내 법에서는 Zn 213.857 nm의 Fe 매트릭스 분광간섭(spectral interference)과 matrix-matched 검량을 따로 확인해야 합니다.
+
+### Coupled Mn/B Modification of LiFePO4/C Cathodes: Structural Characteristics and High-Rate Electrochemical Response
+
+- Ugur Caglayan, Bahar Meryemoglu, Deniz Kadir Takci — Batteries (MDPI) 12(12), 533, 2026
+- 링크: https://doi.org/10.3390/batteries12120533
+- 추가: 2026-12-14 (주간)
+- 핵심: [지난 항목, 2026-12-04 공개] Fe-site Mn(2.5–10 mol%)·P-site B(2 mol%) co-doped LiFePO4/C(합성은 hydrothermal + 700 °C Ar/H2 소성, wet route). 조성은 microwave digestion(aqua regia) 후 Fe·P는 ICP-OES(Optima 7000DV), Mn·B는 ICP-MS(NexION 2000P)로 나눠 측정해 LiFe0.953Mn0.047P0.981B0.019O4(Mn 회수 ~94%, B ~95%)를 확인했습니다.
+- 시사점: 주성분은 ICP-OES, 저함량 dopant(특히 B)는 ICP-MS로 나누는 구성은 참고할 만하지만, B는 microwave 용기·유리 기구 blank와 memory effect, 11B의 고Fe matrix 감도 억제가 문제이므로 사내 법에서는 PFA 용기·NH3 rinse·matrix-matched 검량으로 B 회수율을 따로 검증해야 합니다.
 
 ### Overcoming Incomplete Digestion of Ti-Doped LiFePO4 Cathode Materials: Microwave-Assisted Sample Preparation and Single-Laboratory Validated ICP-OES Determination of Li, Fe, P, and Ti
 
@@ -143,6 +157,14 @@
 - 추가: 2026-12-07 (주간)
 - 핵심: 한국 Rumien의 다층 glass interposer(MLG, 0.145 mm 유리 5장·배선 7층, 총 0.845 mm)가 CES 2027 Innovation Awards Best of Innovation 선정. 미리 성형한 solid Cu 도체를 TGV에 넣는 'Wire Core' 방식으로, 약 3만 개 TGV 기준 via 형성 시간을 16시간 이상(전해도금)에서 약 2시간으로 줄였다고 주장합니다(CES 측 미검증).
 - 시사점: 다층 유리 적층 구조는 유리/접착층/Cu 계면이 여러 개라, LA-ICP-MS depth profiling으로 층간 Cu 확산과 접착층의 할로겐·금속 오염을 보는 분석 수요가 생깁니다.
+
+### [glass core] Haiji Semiconductor Completes Tens of Millions in Series A Financing, Led by Yuanqi Capital
+
+- Longbridge (科创板日报 기사 재게재) — Longbridge News, 2026-12-13, 2026
+- 링크: https://longbridge.com/en/news/308575228
+- 추가: 2026-12-14 (주간)
+- 핵심: 항저우의 TGV(through-glass via) 유리기판 업체 Haiji Semiconductor(2024년 설립)가 수천만 위안 Series A를 유치해 MicroLED 디스플레이용 glass 기반 공정을 반도체 advanced packaging으로 넓힙니다. 같은 기사에 JNTC의 NVIDIA용 2 mm glass core 유상 샘플 공급, BOE의 glass 기반 패키징 시험 라인(24층, 100×100 mm 이상), TSTC의 Bengbu TGV pilot line(약 1.5억 위안) 소식이 함께 정리돼 있습니다.
+- 시사점: 중국·한국 신규 TGV 공급사가 늘면 입고 glass core의 조성 편차(alkali, B, Fe 등)와 via 금속화 층 오염이 공급사마다 달라질 수 있으므로, 공급사별 LA-ICP-MS fingerprint와 Cu/seed layer–glass 계면 depth profile 비교 법을 준비할 시점입니다.
 
 ### [PID] A versatile approach for the preparation of matrix-matched standards for LA-ICP-MS analysis – Standard addition by the spraying of liquid standards
 
