@@ -1,15 +1,14 @@
 # 핵심 문헌 Baseline + 주간 업데이트
 
-최종 업데이트: 2026-12-21
+최종 업데이트: 2026-12-28
 
-## 이번 주 신규 (2026-12-21)
+## 이번 주 신규 (2026-12-28)
 
-- [Lithium iron phosphate cathode material and its preparation method, cathode sheet, secondary battery (CN123308577A)](https://eureka.patsnap.com/patent/CN123308577A) — 중국 특허 공개 CN123308577A (공개 2026-12-18, 출원 2026-11-20)
-- [Secondary sintering method of lithium iron phosphate, lithium iron phosphate cathode material and lithium ion battery (CN123288723A)](https://eureka.patsnap.com/patent/CN123288723A) — 중국 특허 공개 CN123288723A (공개 2026-12-15, 출원 2026-11-12)
-- [Coated lithium iron phosphate cathode material, its preparation method, cathode electrode containing the cathode material, and lithium iron phosphate battery (CN123095736B)](https://eureka.patsnap.com/patent/CN123095736B) — 중국 특허 등록 공고 CN123095736B (공고 2026-12-18, 출원 2026-10-15)
-- [Lithium iron phosphate positive electrode material and preparation method thereof (CN123278323A)](https://eureka.patsnap.com/patent/CN123278323A) — 중국 특허 공개 CN123278323A (공개 2026-12-11, 출원 2026-10-29)
-- [glass core] [[News] Broadcom, TOPPAN Reportedly Eye 2027 Glass Substrate Pilot Line, Pressuring Samsung Electro-Mechanics](https://www.trendforce.com/news/2026/12/14/news-broadcom-toppan-reportedly-eye-2027-glass-substrate-pilot-line-pressuring-samsung-electro-mechanics/) — TrendForce News, 2026-12-14
-- [glass core] [A method of manufacturing a TGV substrate (CN123325125A)](https://eureka.patsnap.com/patent/CN123325125A) — 중국 특허 공개 CN123325125A (공개 2026-12-18, 출원 2025-09-28)
+- [2026年高压实磷酸铁锂专利“开卷”](https://c.m.163.com/news/a/LEM67G8N0532744H.html) — 中国粉体网 / NetEase 网易号 (업계 뉴스·특허 동향 분석), 2026-12-21
+- [实现“零的突破”！乐平诞生全球锂电检测首项国际标准 (ISO 12467-3:2026 발행)](https://www.thepaper.cn/newsDetail_forward_34785168) — 澎湃新闻 The Paper (2026-12-25 보도; 표준 발행일 2026-12-21)
+- [glass core] [Broadcom Validates Samsung Electro-Mechanics' Glass Substrate](https://www.thelec.net/news/articleView.html?idxno=16764) — The Elec, 2026-12-24 (TrendForce 2026-12-24 후속 보도)
+- [glass core] [Taiwan Supply Chain Races to Validate Glass Core Substrates for AI Chips](https://www.technetbooks.com/2026/12/taiwan-supply-chain-races-to-validate.html) — Technetbook, 2026-12-25
+- [epoxy] [SK hynix Completes Development and Begins Mass Production of 'HBM4E'](https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html) — PR Newswire, 2026-12-26 (Seoul dateline 2026-12-27)
 
 ## LFP solid-state synthesis (고상합성)
 
@@ -52,6 +51,14 @@
 - 추가: 2026-12-21 (주간)
 - 핵심: FePO4·Li2CO3(Li:Fe 1.035)·glucose를 wet sand milling(ZrO2 0.6 mm bead, D50 ~0.45 µm)·spray drying 후 N2에서 350 °C/3 h → 700 °C/10 h 2단 소성해 carbon-coated LFP(C ~2.6 wt%)를 만들고, 그 위에 nano Li3PO4와 PEDOT:PSS(1:1, 총 1–3 wt%)를 수계로 2차 coating한 뒤 220 °C/4 h 열처리합니다. 전도도·Li-ion 이동·rate·압축밀도를 함께 개선한다는 주장입니다.
 - 시사점: 의도적으로 Li3PO4를 표면에 입히는 설계라 Li3PO4를 불순상(impurity phase)으로 보는 기존 QC 기준(Li 과량, P 과량)과 충돌하므로, 총 Li/P(ICP-OES)와 수용성 Li·PO4(용출 후 ICP/IC), PEDOT:PSS 유래 S 함량을 구분해 측정하는 법이 필요합니다. ZrO2 bead 마모에 의한 Zr 오염도 ICP-MS 점검 대상입니다.
+
+### 2026年高压实磷酸铁锂专利“开卷”
+
+- 中国粉体网 (网易号 게재) — 中国粉体网 / NetEase 网易号 (업계 뉴스·특허 동향 분석), 2026-12-21, 2026
+- 링크: https://c.m.163.com/news/a/LEM67G8N0532744H.html
+- 추가: 2026-12-28 (주간)
+- 핵심: CNIPA에서 2026년 1–11월 공개된 고압밀(high compaction density) LFP 특허 47건(출원인 32곳)을 정리해, 2회/다단 소성(two-step/multi-step sintering)·저온·gradient sintering·분위기 제어와 FePO4·ferrous oxalate·Fe2O3·FeOOH 등 원료 route, Ti·V·Mg·Al·Nb doping이 주요 경쟁축이라고 분석했습니다. 압밀 밀도 목표는 2.5–2.6 → 2.7–2.8 g/cm³, 일부 3.0 g/cm³ 이상으로 올라가는 추세입니다(구체 소성 조건은 기사에 없음).
+- 시사점: 다단 소성과 대·소립 복배(bimodal blending)가 표준화되면 lot 간 Li/Fe/P 비와 doping 원소의 입도별 편차가 QC 포인트가 되므로, 입도 분급 시료별 ICP-OES 조성 비교와 소성 분위기 유래 Fe2P·Li3PO4 상 확인(XRD 병행)을 묶은 공정 모니터링 프로토콜을 준비할 만합니다.
 
 ### Phospho-olivines as Positive-Electrode Materials for Rechargeable Lithium Batteries
 
@@ -118,6 +125,14 @@
 - 추가: 2026-12-21 (주간)
 - 핵심: [지난 항목, 2026-12-11 공개] FePO4·Li2CO3·glucose·PEG·TiO2·sodium benzoate(방향족 Na염 탄소원)를 sand milling·spray drying 후 800 °C/10 h N2 소성하는 고상합성 LFP로, Na 300–1500 ppm·Ti 3000–6000 ppm을 규정합니다. 명세서 시험법에는 acid digestion 후 Na를 ICP-OES로, Ti를 microwave digestion 후 ICP-AES(334.941 nm)로 측정하고, 0.008 mol/L HCl 2 h 침지 여액의 Fe를 ICP-OES로 정량해 Fe 용출률(iron dissolution, ppm)을 계산하는 방법이 있습니다(ICP 조건은 요약본 기준이라 원문 확인 권장).
 - 시사점: dopant 규격을 ppm 단위로 청구항에 넣은 특허라 Na·Ti 정량 불확도가 권리범위 판단과 직결되며, 묽은 HCl Fe 용출 시험은 사내 Fe 용출 QC나 자성 이물 평가와 연계할 수 있는 간단한 ICP-OES 시험 설계로 참고할 만합니다.
+
+### 实现“零的突破”！乐平诞生全球锂电检测首项国际标准 (ISO 12467-3:2026 발행)
+
+- 畅享乐平 투고 (澎湃号·政务); 표준 주관 广东邦普循环科技有限公司(Brunp) — 澎湃新闻 The Paper (2026-12-25 보도; 표준 발행일 2026-12-21), 2026
+- 링크: https://www.thepaper.cn/newsDetail_forward_34785168
+- 추가: 2026-12-28 (주간)
+- 핵심: ISO 12467-3:2026(복합 리튬 산화물 화학분석 — 제3부: Li2CO3·LiOH 함량 측정)이 2026-12-21 발행됐으며, LCO·NCM·LFP·LMO 양극재의 잔류 리튬(free lithium, Li2CO3/LiOH)을 전위차 적정(potentiometric titration)으로 정량하는 방법입니다. 邦普(Brunp)가 주관하고 9개국 58명 전문가가 참여한, 리튬전지 양극재 시험 분야 첫 국제표준이라고 보도됐습니다.
+- 시사점: 잔류 리튬은 적정법이지만 ICP-OES 총 Li와 짝지어 보면 결정 내 Li와 표면 잔류 Li(Li3PO4·Li2CO3)의 물질수지를 맞출 수 있으므로, 사내 LFP 시험법을 GB/T·YS/T 중심에서 ISO 12467 계열로 교차 검증(cross-reference)하는 작업을 검토할 시점입니다.
 
 ### Overcoming Incomplete Digestion of Ti-Doped LiFePO4 Cathode Materials: Microwave-Assisted Sample Preparation and Single-Laboratory Validated ICP-OES Determination of Li, Fe, P, and Ti
 
@@ -216,6 +231,30 @@
 - 추가: 2026-12-21 (주간)
 - 핵심: Si에 500 µm 홈을 deep etching·측벽 산화한 뒤 nano glass powder를 채우고 bulk glass를 anodic bonding해 1000 °C/3 h reflow하여 glass를 형성하고, sandblasting·laser ablation·DRIE·laser-modified etching으로 via를 뚫은 다음 seed layer sputtering·전해도금·연마로 TGV(through-glass via) 기판을 만드는 MEMS 진공 패키징용 공법입니다. 청구 범위는 공법, TGV 기판, MEMS 소자입니다.
 - 시사점: glass powder reflow와 anodic bonding을 거치는 구조라 Si/SiO2–glass 계면으로의 Na·K 이동과 seed layer(Ti/Cu/Au) 확산이 관건이며, 단면 LA-ICP-MS line scan이나 fs-laser depth profiling으로 alkali 분포와 금속 확산을 함께 보는 계면 분석 아이디어로 연결됩니다.
+
+### [glass core] Broadcom Validates Samsung Electro-Mechanics' Glass Substrate
+
+- Selye Moon — The Elec, 2026-12-24 (TrendForce 2026-12-24 후속 보도), 2026
+- 링크: https://www.thelec.net/news/articleView.html?idxno=16764
+- 추가: 2026-12-28 (주간)
+- 핵심: 삼성전기(SEMCO)의 glass core 기판이 AI chip·수동소자를 실장한 완성 패키지 단계에서 Broadcom의 초기 신뢰성 평가를 통과했다는 보도로, TSMC가 패키징·시험을 맡았고 FC-BGA의 CCL organic core를 glass로 바꾸고 build-up은 ABF를 쓴 구조입니다. glass core는 JWMT·Chemtronics·Soulbrain 공급분과 세종 pilot line 물량이며, CTE mismatch에 따른 warpage와 수평 crack(SeWaRe)이 여전히 핵심 과제라고 전했습니다.
+- 시사점: 공급사 3곳 이상의 glass core가 동일 패키지에 들어가는 단계이므로, 수입검사용으로 glass 벌크 조성(B·Al·alkali)과 TGV 측벽·ABF 계면의 Cu·Na 확산을 LA-ICP-MS로 공급사별 fingerprinting하고 crack 발생 부위와 연계하는 방법을 선제적으로 확보할 가치가 있습니다.
+
+### [glass core] Taiwan Supply Chain Races to Validate Glass Core Substrates for AI Chips
+
+- mgtid (Technetbook) — Technetbook, 2026-12-25, 2026
+- 링크: https://www.technetbooks.com/2026/12/taiwan-supply-chain-races-to-validate.html
+- 추가: 2026-12-28 (주간)
+- 핵심: Nvidia가 대만·일본·한국 공급망에 glass core 개발 가속을 요구해 2027년 trial run이 예상되며, TSMC CoPoS(310×310 mm panel)는 2027년 시험생산·2028년 하반기 양산 목표라고 전했습니다. Chuanbao는 월 500 panel 규모 TGV line을 운영 중이고, Kinsus는 Cu hole filling 시 glass crack 위험 때문에 through-ceramic via로 방향을 틀었으며, drilling 중 microcrack이 최대 생산 장애로 지목됐습니다.
+- 시사점: panel 대형화(510×515 mm)와 공급사 다변화로 위치별 조성·오염 편차 관리가 필요해지므로, 대면적 glass의 다점 LA-ICP-MS mapping 샘플링 계획과 TGV via 내 Cu 충전 계면의 depth profiling 조건(fs-laser, 저 fluence)을 미리 설계해 둘 만합니다.
+
+### [epoxy] SK hynix Completes Development and Begins Mass Production of 'HBM4E'
+
+- SK hynix Inc. (보도자료) — PR Newswire, 2026-12-26 (Seoul dateline 2026-12-27), 2026
+- 링크: https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html
+- 추가: 2026-12-28 (주간)
+- 핵심: SK hynix가 1c DRAM 32 Gb die 8단 적층(8-High, 32 GB) HBM4E 양산을 시작했으며, 16 Gbps/pin 초과 속도와 20% 이상 전력효율 개선, 12 nm base die를 내세웠습니다. 적층 공정은 Advanced MR-MUF(Mass Reflow Molded Underfill, 칩 사이에 액상 보호재를 주입·경화)이며 12-High(48 GB)는 6월부터 샘플 공급 중입니다.
+- 시사점: MR-MUF용 epoxy molded underfill은 die 간 좁은 gap에 충전되므로 Cl⁻·Na⁺ 등 이온성 불순물과 filler 유래 U/Th(α-ray) 관리가 신뢰성에 직결되며, MIC(microwave-induced combustion)-IC/ICP-MS 벌크 분석과 단면 LA-ICP-MS로 충전부 원소 분포를 함께 보는 method가 유용합니다.
 
 ### [PID] A versatile approach for the preparation of matrix-matched standards for LA-ICP-MS analysis – Standard addition by the spraying of liquid standards
 
